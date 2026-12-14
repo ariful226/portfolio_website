@@ -12,7 +12,6 @@ function Skills() {
     <section id="skills" className="skills section">
 
       <div className="section-title">
-        <p>What I Know</p>
         <h2>My Skills</h2>
       </div>
 
@@ -21,7 +20,7 @@ function Skills() {
         {skills.map((skill) => (
           <div className="skill-card" key={skill}>
             <h3>{skill}</h3>
-            <p>Learning & practicing</p>
+            <p></p>
           </div>
         ))}
 

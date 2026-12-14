@@ -3,14 +3,14 @@ function Hero() {
     <section id="home" className="hero">
       <div className="hero-content">
 
-        <p className="hero-small-text">
+        <h1>
+          Hello,
+          <span>I'm Ariful Haque</span>
+        </h1>
+        
+         <p className="hero-small-text">
           Welcome to my portfolio
         </p>
-
-        <h1>
-          Hello, I'm a
-          <span> Computer Science Student</span>
-        </h1>
 
         <p className="hero-description">
           I am passionate about programming, web development

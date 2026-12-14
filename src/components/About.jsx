@@ -3,7 +3,6 @@ function About() {
     <section id="about" className="about section">
 
       <div className="section-title">
-        <p>Get To Know Me</p>
         <h2>About Me</h2>
       </div>
 
