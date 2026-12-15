@@ -1,7 +1,8 @@
-import "./App.css"; //src-এর ভিতরের App.css ব্যবহার করো
+// Import the main stylesheet
+import "./App.css";
 
+// Import all portfolio components
 import Navbar from "./components/Navbar";
-//components folder-এর ভিতরের Navbar.jsx  file ব্যবহার করো
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/Skills";
