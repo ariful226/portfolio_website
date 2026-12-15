@@ -1,9 +1,10 @@
+// Navigation bar for all portfolio sections
 function Navbar() {
   return (
     <nav className="navbar">
-      <div className="logo">
-        My Portfolio
-      </div>
+      <a href="#home" className="logo">
+        Ariful<span>.</span>
+      </a>
 
       <div className="nav-links">
         <a href="#home">Home</a>

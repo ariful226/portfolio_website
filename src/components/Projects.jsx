@@ -1,70 +1,73 @@
+// Portfolio project showcase
 function Projects() {
 
   const projects = [
     {
-      title: "Portfolio Website",
+      number: "01",
+      title: "CampusSheba",
       description:
-        "A responsive personal portfolio website built with React."
+        "A campus service and complaint management platform designed to help students access university services.",
+      technologies: ["React", "JavaScript", "Node.js", "MySQL"],
+      repoUrl: "https://github.com/ariful226/CampusSheba"
     },
-
     {
-      title: "Library Management System",
+      number: "02",
+      title: "Personal Portfolio",
       description:
-        "A system designed to manage books, students and library activities."
+        "A responsive personal portfolio website to showcase my skills, education and projects.",
+      technologies: ["React", "CSS", "JavaScript"],
+      repoUrl: "https://github.com/ariful226/portfolio_website"
     },
-
     {
-      title: "ShebaLink",
+      number: "03",
+      title: "Programming Practice",
       description:
-        "A local service finding platform for connecting users with service providers."
+        "A collection of academic programming exercises and practice projects.",
+      technologies: ["C", "C++", "Python"],
+      repoUrl: ""
     }
   ];
 
   return (
-    <section
-      id="projects"
-      className="projects section"
-    >
+    <section id="projects" className="section-container section">
 
-      <div className="section-title">
-        <p>My Recent Work</p>
-        <h2>My Projects</h2>
+      <div className="section-heading">
+        <p>WHAT I HAVE WORKED ON</p>
+        <h2>Featured <span>Projects</span></h2>
       </div>
 
-      <div className="projects-container">
+      <div className="projects-grid">
 
         {projects.map((project) => (
+          <div className="project-card" key={project.number}>
 
-          <div
-            className="project-card"
-            key={project.title}
-          >
+            <div className="project-top">
+              <span className="project-number">{project.number}</span>
 
-            <div className="project-icon">
-              💻
+              {project.repoUrl && (
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-symbol"
+                  aria-label={`View ${project.title} GitHub repository`}
+                >
+                  ↗
+                </a>
+              )}
             </div>
 
-            <h3>
-              {project.title}
-            </h3>
+            <h3>{project.title}</h3>
 
-            <p>
-              {project.description}
-            </p>
+            <p>{project.description}</p>
 
-            <button
-              className="project-btn"
-              onClick={() =>
-                alert(
-                  `${project.title} project selected!`
-                )
-              }
-            >
-              View Project
-            </button>
+            <div className="project-tags">
+              {project.technologies.map((tech) => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
 
           </div>
-
         ))}
 
       </div>

@@ -1,34 +1,30 @@
+// About me section
 function About() {
   return (
-    <section id="about" className="about section">
+    <section id="about" className="section-container section">
 
-      <div className="section-title">
-        <h2>About Me</h2>
+      <div className="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
       </div>
 
-      <div className="about-content">
+      <div className="about-card">
 
-        <div className="about-card">
-          <h3>Who I Am</h3>
+        <div className="about-icon">👨‍💻</div>
+
+        <div>
+          <h3>A little about me</h3>
 
           <p>
-            I am a Computer Science student interested in
-            web development, programming and technology.
+            I am Ariful, a Computer Science student at
+            Metropolitan University. I am interested in
+            programming, web development and software technology.
           </p>
 
           <p>
-            I enjoy learning new technologies and building
-            projects that help me improve my programming skills.
-          </p>
-        </div>
-
-        <div className="about-card">
-          <h3>My Goal</h3>
-
-          <p>
-            My goal is to become a skilled software developer
-            and continuously improve my knowledge in modern
-            web technologies.
+            I enjoy learning programming languages, exploring
+            new technologies and creating practical projects
+            to improve my knowledge and skills.
           </p>
         </div>
 

@@ -1,15 +1,18 @@
+// Website footer
 function Footer() {
   return (
     <footer className="footer">
 
-      <h3>My Portfolio</h3>
+      <a href="#home" className="logo">
+        Ariful<span>.</span>
+      </a>
 
       <p>
-        Built with React and CSS.
+        Computer Science Student | Programmer | Learner
       </p>
 
-      <p>
-        © 2026 My Portfolio. All rights reserved.
+      <p className="copyright">
+        © 2026 Ariful. All rights reserved.
       </p>
 
     </footer>

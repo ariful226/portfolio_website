@@ -1,135 +1,112 @@
+// Contact information and frontend demo form
 import { useState } from "react";
 
 function Contact() {
 
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    message: ""
-  });
-
   const [submitted, setSubmitted] = useState(false);
 
-  function handleChange(event) {
-
-    const { name, value } = event.target;
-
-    setFormData({
-      ...formData,
-      [name]: value
-    });
-
-  }
-
   function handleSubmit(event) {
-
     event.preventDefault();
-
     setSubmitted(true);
-
-    setFormData({
-      name: "",
-      email: "",
-      message: ""
-    });
-
+    event.target.reset();
   }
 
   return (
-    <section
-      id="contact"
-      className="contact section"
-    >
+    <section id="contact" className="section-container section">
 
-      <div className="section-title">
-
-        <p>Let's Connect</p>
-
-        <h2>
-          Contact Me
-        </h2>
-
+      <div className="section-heading">
+        <h2>Contact <span>Me</span></h2>
       </div>
 
+      <div className="contact-grid">
 
-      <div className="contact-container">
+        <div className="contact-details">
 
-
-        <div className="contact-card">
-
-          <h3>
-            Get In Touch
-          </h3>
+          <h3>Get In Touch</h3>
 
           <p>
-            If you would like to contact me,
-            feel free to reach out.
+            Feel free to contact me for discussions,
+            collaboration or learning opportunities.
           </p>
 
-          <div className="contact-info">
+          <a href="mailto:arifulhaq.mu@gmail.com" className="contact-item">
+            <span>✉️</span>
+            <div>
+              <small>Email</small>
+              <strong>arifulhaq.mu@gmail.com</strong>
+            </div>
+          </a>
 
-            <p>
-              📧 arifulhaq.mu@gmail.com
-            </p>
-
-            <p>
-              📍 Bangladesh
-            </p>
-
+          <div className="contact-item">
+            <span>📍</span>
+            <div>
+              <small>Location</small>
+              <strong>Sylhet, Bangladesh</strong>
+            </div>
           </div>
+
+          <a href="https://github.com/ariful226" 
+             target="_blank"
+             rel="noopener noreferrer"
+             className="contact-item">
+            <span>💻</span>
+            <div>
+              <small>GitHub</small>
+              <strong>Visit My GitHub Profile</strong>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ariful-haque-ab8399367"
+             target="_blank"
+             rel="noopener noreferrer"
+             className="contact-item"
+          >   
+            <span>🔗</span>
+            <div>
+              <small>LinkedIn</small>
+              <strong>Visit My LinkedIn Profile</strong>
+            </div>
+          </a>
 
         </div>
 
+        <form className="contact-form" onSubmit={handleSubmit}>
 
-        <form
-          className="contact-form"
-          onSubmit={handleSubmit}
-        >
+          <h3>Send Me a Message</h3>
 
+          <label htmlFor="contactName">Your Name</label>
           <input
+            id="contactName"
             type="text"
-            name="name"
-            placeholder="Your Name"
-            value={formData.name}
-            onChange={handleChange}
+            placeholder="Enter your name"
             required
           />
 
-
+          <label htmlFor="contactEmail">Your Email</label>
           <input
+            id="contactEmail"
             type="email"
-            name="email"
-            placeholder="Your Email"
-            value={formData.email}
-            onChange={handleChange}
+            placeholder="Enter your email"
             required
           />
 
-
+          <label htmlFor="contactMessage">Message</label>
           <textarea
-            name="message"
-            placeholder="Your Message"
+            id="contactMessage"
             rows="5"
-            value={formData.message}
-            onChange={handleChange}
+            placeholder="Write your message..."
             required
           ></textarea>
 
-
-          <button
-            type="submit"
-            className="btn primary-btn"
-          >
-            Send Message
+          <button type="submit" className="btn primary-btn">
+            Submit Message →
           </button>
 
-
           {submitted && (
-
             <p className="success-message">
-              ✅ Your message has been submitted successfully!
+              Your message has been submitted in this demo form.
+              It has not been sent to an email address.
             </p>
-
           )}
 
         </form>
